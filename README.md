@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-AAGJ830911MGTYVN00
+AAGJ830911MGTYVN00
